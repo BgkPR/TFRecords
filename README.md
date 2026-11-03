@@ -1,17 +1,17 @@
 # TFRecords - 2026 EDITION
 Ever wanted a list of aliases to see who Mr. KnowItAll500 changed their alias to this week? Unfortunately, this doesn't solve it. 
 
-# What?
-It's obviously a list?
+# What's this?
+A list of all recorded matches.
 
-# But what if I want the raw data?
-16GB, and counting, worth of casual POV demo files? Sure, someday.
+# If I (you) want the raw data?
+In the off chance that the POV files includes personally identifiable data, no.
 
-# And what about those random files?
-Rebuilt and then some more. Obviously not usable, templates as is, especially in regards to security. Want an SQL injection? Go ahead. Was it worth wasting time on GPT slop? No.
+# What is that random program file?
+A recreation of the original (nonslop), and stable, version maintaining the file archives posted here for demonstration. Want an SQL injection? Go ahead, use the unsafe version. Was it worth wasting time on that slop? No, I don't use it for good reason.
 
 # Glicko?
-What's that? "Balanced matches?" a myth propogated by the enigmata. Everybody's getting rolled, that includes closets, no exceptions.
+What's that? "Balanced matches?" A myth propagated by the enigmata. Everybody's getting spawncamped in dustbowl at some point.
 
 # Why?
-I don't know, so I'll make some up on the spot. Look through it, make the mistake of looking at it, or not at all! You do you. I have my reasons, so do you. Maybe you got a use for finding cheeto party users. Or anything else.
+I don't know, so here's a few things: Look through it, make the mistake of looking at it, find something new, or nothing at all! You do you.
